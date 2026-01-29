@@ -1,0 +1,10 @@
+name: coinflip
+version: '${project.version}'
+main: com.byterpointer.minecraft.coinflip.Main
+
+commands:
+  coinflip:
+    description: Tire cara ou coroa valendo dinheiro!
+    usage: /coinflip
+    aliases:
+      - cf
